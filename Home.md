@@ -1,1 +1,1 @@
-Welcome to the HomeFurnishingWithARKit wiki!
+Welcome to the Home Furnishing with ARKit wiki!
