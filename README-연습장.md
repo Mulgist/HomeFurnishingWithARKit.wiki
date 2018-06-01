@@ -4,7 +4,7 @@ Using Home Furnishing AR, you can freely place furniture anywhere with your iOS 
 ### Main Functions
 - Social sign-in (Google, Microsoft)
 - Place furniture objects
-- A total of 50 furniture objects (from IKEA)
+- A total of 50 furniture (from IKEA)
 - Saving and loading place information (login required)
 - Furniture simple profile and sales web page access
 - Saving screenshot
