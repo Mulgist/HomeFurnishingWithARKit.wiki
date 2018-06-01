@@ -1,7 +1,27 @@
 # Home Furnishing AR with ARKit on iOS
+Using Home Furnishing AR, you can freely place furniture anywhere with your iOS device.
+
+### Main Functions
+- Social sign-in (Google, Microsoft)
+- Place furniture objects
+- A total of 50 furniture objects (from IKEA)
+- Saving and loading place information (login required)
+- Furniture simple profile and sales web page access
+- Saving screenshot
+
+### External Library List
+- [Alamofire](https://github.com/Alamofire/Alamofire)
+- [AlamofireImage](https://github.com/Alamofire/AlamofireImage)
+- [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON)
+- [Localize-Swift](https://github.com/marmelroy/Localize-Swift)
+
+### Secret File Information
+[The Secret File Guide](https://github.com/Mulgist/HomeFurnishingWithARKit/wiki/The-Secret-File-Guide)
+
+## Korean Description
 Home Furnishing AR을 이용해 iOS 디바이스를 가지고 언제 어디서든 가구들을 자유롭게 배치해 보세요.    
 
-## 주요 기능
+### 주요 기능
 - 소셜 로그인 (Google, Microsoft)
 - 가구 오브젝트 배치
 - 총 50가지의 가구 (IKEA)
@@ -9,11 +29,11 @@ Home Furnishing AR을 이용해 iOS 디바이스를 가지고 언제 어디서�
 - 가구 간단 프로필 및 판매 웹페이지 접속
 - 스크린샷
 
-## 외부 라이브러리 목록
+### 외부 라이브러리 목록
 - [Alamofire](https://github.com/Alamofire/Alamofire)
 - [AlamofireImage](https://github.com/Alamofire/AlamofireImage)
 - [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON)
 - [Localize-Swift](https://github.com/marmelroy/Localize-Swift)
 
-## 비밀 파일 정보
+### 비밀 파일 정보
 [The Secret File Guide](https://github.com/Mulgist/HomeFurnishingWithARKit/wiki/The-Secret-File-Guide)
