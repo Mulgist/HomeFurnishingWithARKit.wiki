@@ -16,7 +16,7 @@ Using Home Furnishing AR, you can freely place furniture anywhere with your iOS 
 - [Localize-Swift](https://github.com/marmelroy/Localize-Swift)
 
 ### Secret File Information
-[The Secret File Guide](https://github.com/Mulgist/HomeFurnishingWithARKit/wiki/The-Secret-File-Guide)
+- [The Secret File Guide](https://github.com/Mulgist/HomeFurnishingWithARKit/wiki/The-Secret-File-Guide)
 
 ## Korean Description
 Home Furnishing AR을 이용해 iOS 디바이스를 가지고 언제 어디서든 가구들을 자유롭게 배치해 보세요.    
@@ -36,4 +36,4 @@ Home Furnishing AR을 이용해 iOS 디바이스를 가지고 언제 어디서�
 - [Localize-Swift](https://github.com/marmelroy/Localize-Swift)
 
 ### 비밀 파일 정보
-[The Secret File Guide](https://github.com/Mulgist/HomeFurnishingWithARKit/wiki/The-Secret-File-Guide)
+- [The Secret File Guide](https://github.com/Mulgist/HomeFurnishingWithARKit/wiki/The-Secret-File-Guide)
