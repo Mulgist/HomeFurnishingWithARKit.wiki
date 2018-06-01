@@ -18,6 +18,8 @@ Using Home Furnishing AR, you can freely place furniture anywhere with your iOS 
 ### Secret File Information
 - [The Secret File Guide](https://github.com/Mulgist/HomeFurnishingWithARKit/wiki/The-Secret-File-Guide)
 
+**[This project is an assignment for 2018 Hanyang University ERICA Campus Computer Capstone Design.]**
+
 ## Korean Description
 Home Furnishing AR을 이용해 iOS 디바이스를 가지고 언제 어디서든 가구들을 자유롭게 배치해 보세요.    
 
@@ -37,3 +39,5 @@ Home Furnishing AR을 이용해 iOS 디바이스를 가지고 언제 어디서�
 
 ### 비밀 파일 정보
 - [The Secret File Guide](https://github.com/Mulgist/HomeFurnishingWithARKit/wiki/The-Secret-File-Guide)
+
+**[이 프로젝트는 2018 한양대학교 ERICA캠퍼스 컴퓨터 캡스톤 디자인을 위한 과제 프로젝트입니다.]**
